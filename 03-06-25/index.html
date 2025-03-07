@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div class="screen menu">
+            <div class="ins">
+                <h1>Game Instruction</h1>
+                <ol>
+                    <li>...............</li>
+                    <li>...............</li>
+                    <li>...............</li>
+                    <li>...............</li>
+                    <li>dst.....</li>
+                </ol>
+            </div>
+            <div class="formMenu">
+                <form class="menuForm">
+                    <input type="text" placeholder="Input username" id="username">
+                    <div class="btn">
+                        <button type="submit" class="submit">Agree</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="screen character">
+            <h1>Character Select</h1>
+            <form class="formChar">
+                <p>Character : <span class="charName"></span></p>
+                <div class="selectChar">
+                    <div class="label">
+                        <label for="dino">
+                            <input type="radio" name="char" value="dino" id="dino">
+                            <img src="Characters/dino/Idle (1).png" alt="char">
+                        </label>
+                        <label for="jack">
+                            <input type="radio" name="char" value="jack" id="jack">
+                            <img src="Characters/jack/Idle (1).png" alt="char" class="test">
+                        </label>
+                        <label for="redhat">
+                            <input type="radio" name="char" value="redhat" id="redhat">
+                            <img src="Characters/redhat/Idle (1).png" alt="char">
+                        </label>
+                        <label for="knight">
+                            <input type="radio" name="char" value="knight" id="knight">
+                            <img src="Characters/knight/Idle (1).png" alt="char">
+                        </label>
+                    </div>
+                    <button type="button" class="randomChar">Random</button>
+                </div>
+                <div class="selectStage">
+                    <p>Stage : <span class="stageName">--</span></p>
+                    <div class="labelStage">
+                        <label for="Stage_1">
+                            <input type="radio" name="stage" value="Stage_1" id="Stage_1">
+                            <img src="Stages/Stage_1/BG.png" alt="stage">
+                        </label>
+                        <label for="Stage_2">
+                            <input type="radio" name="stage" value="Stage_2" id="Stage_2">
+                            <img src="Stages/Stage_2/BG.png" alt="stage">
+                        </label>
+                        <label for="Stage_3">
+                            <input type="radio" name="stage" value="Stage_3" id="Stage_3">
+                            <img src="Stages/Stage_3/BG.png" alt="stage">
+                        </label>
+                        <label for="Stage_4">
+                            <input type="radio" name="stage" value="Stage_4" id="Stage_4">
+                            <img src="Stages/Stage_4/BG.png" alt="stage">
+                        </label>
+                    </div>
+                    <button type="button" class="randomStage">Random</button>
+                </div>
+                <select name="level" id="level">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+                <button type="submit" class="play">Play</button>
+            </form>
+        </div>
+        <div class="screen countdown">
+
+        </div>
+        <div class="screen gameboard">
+            <div class="board">
+                <div class="data">
+                    <h1>SELEKDASH</h1>
+                    <p>Player : <span class="name"></span></p>
+                    <p>Lifetime : <span class="time"></span></p>
+                    <p>Score : <span class="score"></span></p>
+                </div>
+
+                <div class="hearts">
+                    <img src="Elements/heart.png" alt="heart" class="heart">
+                    <img src="Elements/heart.png" alt="heart" class="heart">
+                    <img src="Elements/heart.png" alt="heart" class="heart">
+                    <img src="Elements/heart-o.png" alt="heart" class="heart">
+                    <img src="Elements/heart-o.png" alt="heart" class="heart">
+                </div>
+            </div>
+            <div class="lead">
+                <h1>LEADERBOAD</h1>
+                <select name="sort" id="sort">
+                    <option value="Sort by score">Sort by score</option>
+                </select>
+                <div class="dataLead">
+                    <div class="data">
+                        <p class="nameLead"></p>
+                        <p class="scoreLead"></p>
+                    </div>
+                    <button type="button">Detail</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="Box.js"></script>
+    <script src="Coin.js"></script>
+    <script src="Meteor.js"></script>
+    <script src="Player.js"></script>
+
+    <script src="Menu.js"></script>
+    <script src="Character.js"></script>
+    <script src="Countdown.js"></script>
+    <script src="Gameboard.js"></script>
+    <script src="screen.js"></script>
+</body>
+
+</html>

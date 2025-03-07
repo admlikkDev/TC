@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    font-family: verdana;
+    background-color: gray;
+}
+
+.app {
+    width: 1000px;
+    height: 600px;
+    background-color: burlywood;
+}
+
+.screen {
+    pointer-events: none;
+    display: none;
+    z-index: -1;
+}
+
+.screen.active {
+    display: flex;
+    pointer-events: all;
+    z-index: 1;
+}
+
+.screen.menu{
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.screen.character {
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.screen.countdown {
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    font-size: 200px;
+    color: white;
+}
+
+.ins h1{
+    margin-bottom: 10px;
+}
+
+.ins {
+    display: block;
+}
+
+.ins li {
+    margin-bottom: 5px;
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.submit:disabled{
+    background-color: gray;
+}
+
+.selectChar {
+    width: 20%;
+}
+
+.label {
+    display: flex;
+}
+
+label {
+    position: relative;
+}
+
+label>img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+label > input {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+label input:checked ~ img {
+    border: 1px solid green;
+}
+
+.random {
+    align-self: center;
+    /* width: 100%; */
+}
+
+select {
+    padding: 10px;
+}
+
+.formChar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.play:disabled {
+    background-color: gray;
+}
+
+.screen.gameboard {
+    justify-content: center;
+    height: 100%;
+}
+
+.board {
+    width: 76%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    /* background-image: url(Stages/Stage_1/BG.png); */
+}
+
+.lead {
+    width: 24%;
+    background-color: white;
+    height: 100%;
+}
+
+.data {
+    color: white;
+    margin-top: 20px;
+    margin-left: 20px;
+    z-index: 99;
+}
+
+.data>h1 {
+    margin-bottom: 5px;
+}
+
+.data>p {
+    margin-bottom: 5px;
+}
+
+.hearts {
+    margin-top: 20px;
+    margin-right: 20px;
+    z-index: 99;
+}
+
+.heart{
+    width: 50px;
+}
+
+.tilesContainer {
+    position: absolute;
+    display: grid;
+    width: fit-content;
+    height: fit-content;
+}
